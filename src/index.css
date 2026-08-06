@@ -11,3 +11,172 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Bloch Sphere Styles */
+.bloch-container {
+  width: 100%;
+  height: 100vh;
+  background-color: #111827;
+  display: flex;
+  flex-direction: column;
+}
+
+.bloch-canvas {
+  flex: 1;
+  min-height: 500px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background-color: #0a0e27;
+  cursor: grab;
+}
+
+.bloch-canvas:active {
+  cursor: grabbing;
+}
+
+.controls-panel {
+  background-color: #1f2937;
+  padding: 24px;
+  border-top: 1px solid #374151;
+}
+
+.controls-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+@media (min-width: 768px) {
+  .controls-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.control-label {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.control-slider {
+  width: 100%;
+}
+
+.button-group {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.btn {
+  padding: 8px 16px;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 14px;
+}
+
+.btn-blue {
+  background-color: #2563eb;
+}
+
+.btn-blue:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-red {
+  background-color: #dc2626;
+}
+
+.btn-red:hover {
+  background-color: #b91c1c;
+}
+
+.btn-green {
+  background-color: #16a34a;
+}
+
+.btn-green:hover {
+  background-color: #15803d;
+}
+
+.btn-yellow {
+  background-color: #ca8a04;
+}
+
+.btn-yellow:hover {
+  background-color: #a16207;
+}
+
+.btn-purple {
+  background-color: #9333ea;
+}
+
+.btn-purple:hover {
+  background-color: #7c3aed;
+}
+
+.btn-gray {
+  background-color: #4b5563;
+}
+
+.btn-gray:hover {
+  background-color: #374151;
+}
+
+.state-info {
+  background-color: #374151;
+  padding: 16px;
+  border-radius: 4px;
+  color: white;
+  font-size: 14px;
+}
+
+.state-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.state-equation {
+  font-family: 'Courier New', monospace;
+}
+
+.state-help {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #d1d5db;
+}
+
+.bloch-canvas canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  cursor: inherit;
+  touch-action: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+#root {
+  height: 100%;
+}
